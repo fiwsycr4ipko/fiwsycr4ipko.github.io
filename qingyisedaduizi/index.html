@@ -1,0 +1,1074 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>清一色大对子_川渝麻将清一色大对子番型解析_清一色大对子牌型技巧</title>
+<meta name="description" content="清一色大对子是川渝麻将中的高阶番型，本文详解清一色大对子的牌型结构、番数计算、实战打法与常见误区，提供清一色大对子高手进阶指南。">
+<meta name="keywords" content="清一色大对子,清一色大对子番型,清一色大对子怎么打,川渝麻将,麻将牌型">
+<meta name="author" content="清一色大对子牌艺研究所">
+<link rel="canonical" href="https://www.example.com/qingyisedaduizi">
+<meta property="og:title" content="清一色大对子_川渝麻将清一色大对子番型解析_清一色大对子牌型技巧">
+<meta property="og:description" content="清一色大对子是川渝麻将中的高阶番型，详解牌型结构、番数计算、实战打法与常见误区。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#0f6e64;
+  --brand-deep:#0a4c45;
+  --brand-light:#1fa89a;
+  --accent:#e0603a;
+  --accent-soft:#f7d9cf;
+  --ink:#16211f;
+  --ink-soft:#43554f;
+  --line:#d9e3e0;
+  --bg:#f4f8f7;
+  --card:#ffffff;
+  --gold:#c9a227;
+  --radius:14px;
+  --shadow:0 8px 26px rgba(15,110,100,.10);
+  --shadow-hover:0 14px 38px rgba(15,110,100,.20);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;font-size:16px}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-deep);text-decoration:none}
+a:hover{color:var(--accent)}
+:focus-visible{outline:3px solid var(--brand-light);outline-offset:2px;border-radius:4px}
+::selection{background:var(--brand-light);color:#fff}
+
+/* ---------- Skip link ---------- */
+.skip-link{
+  position:absolute;left:-9999px;top:0;background:var(--brand-deep);color:#fff;
+  padding:.7rem 1.2rem;z-index:999;border-radius:0 0 10px 0;
+}
+.skip-link:focus{left:0}
+
+/* ---------- Header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  max-width:1200px;margin:0 auto;padding:.65rem 1.2rem;
+  display:flex;align-items:center;gap:1rem;
+}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-size:1.18rem;font-weight:800;letter-spacing:.5px;
+  color:var(--brand-deep);white-space:nowrap;
+}
+.logo-mark{
+  width:34px;height:34px;border-radius:9px;
+  background:linear-gradient(140deg,var(--brand),var(--brand-light));
+  color:#fff;display:grid;place-items:center;font-size:.82rem;font-weight:800;
+  box-shadow:0 4px 12px rgba(15,110,100,.35);
+  flex:0 0 auto;
+}
+.nav-toggle{
+  margin-left:auto;display:none;
+  background:var(--brand);color:#fff;border:0;border-radius:10px;
+  padding:.55rem .8rem;font-size:.9rem;font-weight:600;cursor:pointer;
+}
+.nav-toggle:hover{background:var(--brand-deep)}
+.main-nav{margin-left:auto}
+.main-nav ul{
+  list-style:none;display:flex;gap:.2rem;margin:0;padding:0;flex-wrap:wrap;
+}
+.main-nav a{
+  display:block;padding:.5rem .78rem;border-radius:9px;
+  font-size:.94rem;font-weight:600;color:var(--ink-soft);
+  transition:background .2s,color .2s;
+}
+.main-nav a:hover{background:rgba(31,168,154,.13);color:var(--brand-deep)}
+.main-nav a.active{background:var(--brand);color:#fff}
+
+/* ---------- Hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(1100px 520px at 78% -10%, rgba(31,168,154,.28), transparent 62%),
+    radial-gradient(760px 420px at 8% 108%, rgba(224,96,58,.20), transparent 60%),
+    linear-gradient(160deg,#0a4c45 0%,#0f6e64 52%,#12807a 100%);
+  color:#eef7f5;
+}
+.hero::after{
+  content:"";position:absolute;inset:0;pointer-events:none;
+  background-image:
+    repeating-linear-gradient(45deg,rgba(255,255,255,.045) 0 2px,transparent 2px 14px);
+}
+.hero-inner{
+  max-width:1200px;margin:0 auto;padding:4.2rem 1.2rem 4.6rem;
+  display:grid;grid-template-columns:1.15fr .85fr;gap:2.6rem;align-items:center;
+  position:relative;z-index:1;
+}
+.hero-tag{
+  display:inline-block;font-size:.82rem;font-weight:700;letter-spacing:2px;
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.25);
+  padding:.32rem .9rem;border-radius:999px;margin-bottom:1.1rem;
+}
+.hero h1{
+  font-size:clamp(2rem,4.4vw,3.1rem);line-height:1.22;margin:0 0 1.1rem;
+  font-weight:800;letter-spacing:.5px;
+}
+.hero h1 em{font-style:normal;color:#ffd66b}
+.hero p.lead{
+  font-size:1.03rem;color:rgba(238,247,245,.90);margin:0 0 1.6rem;max-width:38rem;
+}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap}
+.btn{
+  display:inline-block;padding:.78rem 1.5rem;border-radius:11px;
+  font-weight:700;font-size:.98rem;border:2px solid transparent;cursor:pointer;
+  transition:transform .18s,box-shadow .18s,background .18s,color .18s;
+}
+.btn-primary{background:#ffd66b;color:#0a4c45;box-shadow:0 10px 24px rgba(255,214,107,.28)}
+.btn-primary:hover{background:#ffe391;transform:translateY(-2px)}
+.btn-ghost{background:transparent;color:#eef7f5;border-color:rgba(255,255,255,.5)}
+.btn-ghost:hover{background:rgba(255,255,255,.14);transform:translateY(-2px);color:#fff}
+
+/* hero stat panel */
+.hero-panel{
+  background:rgba(255,255,255,.09);
+  border:1px solid rgba(255,255,255,.22);
+  border-radius:20px;padding:1.5rem;backdrop-filter:blur(6px);
+}
+.hero-panel h2{font-size:1rem;margin:0 0 1rem;color:#ffd66b;letter-spacing:1px;font-weight:700}
+.stat-grid{display:grid;grid-template-columns:1fr 1fr;gap:.9rem}
+.stat{
+  background:rgba(0,0,0,.16);border-radius:12px;padding:.9rem 1rem;
+  border:1px solid rgba(255,255,255,.12);
+}
+.stat b{display:block;font-size:1.5rem;color:#fff;line-height:1.2;font-weight:800}
+.stat span{font-size:.82rem;color:rgba(238,247,245,.78);letter-spacing:.5px}
+.hero-note{
+  margin-top:1rem;font-size:.84rem;color:rgba(238,247,245,.76);
+  border-top:1px dashed rgba(255,255,255,.25);padding-top:.85rem;
+}
+
+/* ---------- Sections ---------- */
+section{padding:3.6rem 0}
+.wrap{max-width:1200px;margin:0 auto;padding:0 1.2rem}
+.section-head{max-width:760px;margin-bottom:2rem}
+.eyebrow{
+  color:var(--brand);font-weight:800;font-size:.82rem;letter-spacing:2.4px;
+  display:block;margin-bottom:.55rem;text-transform:uppercase;
+}
+h2{font-size:clamp(1.5rem,2.6vw,2.05rem);line-height:1.32;margin:0 0 .8rem;font-weight:800;color:var(--brand-deep)}
+h3{font-size:1.12rem;margin:0 0 .55rem;font-weight:800;color:var(--ink)}
+.section-head p{margin:0;color:var(--ink-soft);font-size:.98rem}
+
+/* ---------- Card grid ---------- */
+.grid{display:grid;gap:1.3rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;box-shadow:var(--shadow);
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow-hover);border-color:var(--brand-light)}
+.card .ico{
+  width:44px;height:44px;border-radius:12px;display:grid;place-items:center;
+  background:linear-gradient(140deg,var(--brand),var(--brand-light));
+  color:#fff;font-weight:800;font-size:1rem;margin-bottom:.9rem;
+  box-shadow:0 6px 14px rgba(15,110,100,.28);
+}
+.card p{margin:0;color:var(--ink-soft);font-size:.94rem}
+.card ul{margin:.7rem 0 0;padding-left:1.15rem;color:var(--ink-soft);font-size:.93rem}
+.card li{margin-bottom:.3rem}
+
+/* ---------- Media / content split ---------- */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.2rem;align-items:center}
+.media-frame{
+  border-radius:18px;overflow:hidden;box-shadow:var(--shadow-hover);
+  border:1px solid var(--line);background:#fff;
+}
+.media-frame img{width:100%;object-fit:cover;transition:transform .5s}
+.media-frame:hover img{transform:scale(1.04)}
+.figcap{font-size:.83rem;color:var(--ink-soft);padding:.7rem 1rem;background:#fff;border-top:1px solid var(--line)}
+
+/* ---------- Timeline / steps ---------- */
+.steps{display:grid;gap:1rem}
+.step{
+  display:grid;grid-template-columns:52px 1fr;gap:1rem;align-items:start;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.15rem 1.3rem;box-shadow:var(--shadow);
+  transition:border-color .22s,transform .22s;
+}
+.step:hover{border-color:var(--brand-light);transform:translateX(4px)}
+.step-num{
+  width:52px;height:52px;border-radius:14px;display:grid;place-items:center;
+  background:var(--accent-soft);color:var(--accent);font-weight:800;font-size:1.1rem;
+  border:1px solid rgba(224,96,58,.28);
+}
+.step p{margin:0;color:var(--ink-soft);font-size:.94rem}
+
+/* ---------- Filters ---------- */
+.toolbar{
+  display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;margin-bottom:1.5rem;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1rem 1.1rem;box-shadow:var(--shadow);
+}
+.search-box{position:relative;flex:1 1 260px;min-width:0}
+.search-box input{
+  width:100%;padding:.62rem .9rem .62rem 2.3rem;border-radius:10px;
+  border:1px solid var(--line);background:var(--bg);
+  font-size:.94rem;color:var(--ink);font-family:inherit;
+}
+.search-box input:focus{border-color:var(--brand-light);background:#fff}
+.search-box .si{
+  position:absolute;left:.75rem;top:50%;transform:translateY(-50%);
+  color:var(--brand);font-size:.95rem;pointer-events:none;
+}
+.chip-row{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  padding:.4rem .95rem;border-radius:999px;font-size:.87rem;font-weight:600;
+  cursor:pointer;font-family:inherit;transition:all .18s;
+}
+.chip:hover{border-color:var(--brand-light);color:var(--brand-deep)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.result-hint{font-size:.86rem;color:var(--ink-soft);width:100%}
+
+.article-card{position:relative}
+.article-meta{
+  display:flex;gap:.6rem;align-items:center;font-size:.8rem;color:var(--ink-soft);
+  margin-bottom:.7rem;flex-wrap:wrap;
+}
+.badge{
+  background:rgba(31,168,154,.14);color:var(--brand-deep);
+  padding:.12rem .6rem;border-radius:999px;font-weight:700;font-size:.76rem;
+}
+.like-row{display:flex;gap:.55rem;align-items:center;margin-top:1rem}
+.like-btn,.fav-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.36rem .85rem;font-size:.83rem;font-weight:700;color:var(--ink-soft);
+  cursor:pointer;font-family:inherit;display:inline-flex;gap:.35rem;align-items:center;
+  transition:all .18s;
+}
+.like-btn:hover,.fav-btn:hover{border-color:var(--brand-light);color:var(--brand-deep)}
+.like-btn.liked{background:#fde8e2;border-color:var(--accent);color:var(--accent)}
+.fav-btn.faved{background:#e7f4f2;border-color:var(--brand);color:var(--brand-deep)}
+.empty-state{
+  grid-column:1/-1;text-align:center;color:var(--ink-soft);
+  background:#fff;border:1px dashed var(--line);border-radius:var(--radius);
+  padding:2.4rem 1rem;font-size:.95rem;
+}
+
+/* ---------- FAQ ---------- */
+.faq-list{display:grid;gap:.8rem;max-width:900px}
+.faq-item{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);
+  transition:border-color .2s;
+}
+.faq-item.open{border-color:var(--brand-light)}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;cursor:pointer;
+  padding:1.05rem 1.2rem;font-size:.99rem;font-weight:700;color:var(--brand-deep);
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+  font-family:inherit;
+}
+.faq-q:hover{background:rgba(31,168,154,.07)}
+.faq-q .arrow{transition:transform .25s;color:var(--brand);font-size:.9rem;flex:0 0 auto}
+.faq-item.open .faq-q .arrow{transform:rotate(180deg)}
+.faq-a{
+  display:none;padding:0 1.2rem 1.15rem;color:var(--ink-soft);font-size:.94rem;
+  border-top:1px solid var(--line);
+}
+.faq-item.open .faq-a{display:block}
+
+/* ---------- Quote / Highlight ---------- */
+.quote-band{
+  background:linear-gradient(135deg,var(--brand-deep),#0f6e64 60%,#12807a);
+  color:#eef7f5;border-radius:20px;padding:2.4rem 2rem;
+  display:grid;grid-template-columns:1fr auto;gap:1.6rem;align-items:center;
+  box-shadow:var(--shadow-hover);
+}
+.quote-band p{margin:0;font-size:1.08rem;line-height:1.8}
+.quote-band cite{display:block;margin-top:.9rem;font-style:normal;font-size:.86rem;color:rgba(238,247,245,.75)}
+.quote-band .pill{
+  background:#ffd66b;color:#0a4c45;font-weight:800;padding:.85rem 1.3rem;
+  border-radius:12px;font-size:.95rem;text-align:center;white-space:nowrap;
+}
+
+/* ---------- Copy / share bar ---------- */
+.share-bar{
+  display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1rem 1.2rem;box-shadow:var(--shadow);margin-top:1.6rem;
+}
+.share-bar span{font-size:.88rem;color:var(--ink-soft);font-weight:600}
+.sbtn{
+  border:1px solid var(--line);background:var(--bg);border-radius:9px;
+  padding:.5rem 1rem;font-size:.86rem;font-weight:700;color:var(--brand-deep);
+  cursor:pointer;font-family:inherit;transition:all .18s;
+}
+.sbtn:hover{background:var(--brand);color:#fff;border-color:var(--brand)}
+
+/* ---------- Footer ---------- */
+.site-footer{
+  background:#0b3a35;color:#cfe5e1;padding:3rem 0 1.4rem;margin-top:2rem;
+}
+.footer-grid{
+  max-width:1200px;margin:0 auto;padding:0 1.2rem;
+  display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem;
+}
+.footer-grid h4{color:#fff;font-size:.95rem;margin:0 0 .9rem;letter-spacing:.5px}
+.footer-grid ul{list-style:none;margin:0;padding:0}
+.footer-grid li{margin-bottom:.5rem;font-size:.89rem}
+.footer-grid a{color:#cfe5e1}
+.footer-grid a:hover{color:#ffd66b}
+.footer-brand p{font-size:.89rem;line-height:1.8;color:rgba(207,229,225,.82);margin:.6rem 0 0;max-width:32rem}
+.footer-logo{display:flex;align-items:center;gap:.55rem;color:#fff;font-weight:800;font-size:1.08rem}
+.footer-bottom{
+  max-width:1200px;margin:2rem auto 0;padding:1.2rem 1.2rem 0;
+  border-top:1px solid rgba(255,255,255,.14);
+  font-size:.82rem;color:rgba(207,229,225,.7);
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+}
+
+/* ---------- Toast & back-to-top ---------- */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,26px);
+  background:var(--brand-deep);color:#fff;padding:.75rem 1.4rem;border-radius:11px;
+  font-size:.9rem;font-weight:600;box-shadow:0 12px 30px rgba(0,0,0,.28);
+  opacity:0;pointer-events:none;transition:opacity .28s,transform .28s;z-index:400;
+  max-width:88vw;text-align:center;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;
+  border-radius:50%;border:0;background:var(--brand);color:#fff;
+  font-size:1.1rem;cursor:pointer;box-shadow:0 8px 20px rgba(15,110,100,.4);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .2s;z-index:300;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-deep);transform:translateY(-3px)}
+
+/* ---------- Reveal animation ---------- */
+.reveal{opacity:0;transform:translateY(16px);transition:opacity .6s ease,transform .6s ease}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){
+  .reveal{opacity:1;transform:none;transition:none}
+  html{scroll-behavior:auto}
+  .card:hover,.step:hover,.btn:hover{transform:none}
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:2rem;padding:3.2rem 1.2rem 3.4rem}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr;gap:1.6rem}
+  .split{grid-template-columns:1fr;gap:1.6rem}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:0 14px 30px rgba(15,110,100,.16);
+    display:none;padding:.6rem 1rem 1rem;
+  }
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;gap:.15rem}
+  .main-nav a{padding:.7rem .8rem}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  section{padding:2.6rem 0}
+  .quote-band{grid-template-columns:1fr;text-align:left}
+  .quote-band .pill{justify-self:start}
+  .footer-grid{grid-template-columns:1fr}
+  .hero-panel{padding:1.2rem}
+  .step{grid-template-columns:44px 1fr;padding:1rem}
+  .step-num{width:44px;height:44px;font-size:1rem}
+}
+@media (max-width:480px){
+  html{font-size:15px}
+  .hero h1{font-size:1.7rem}
+  .hero-actions .btn{width:100%;text-align:center}
+  .stat-grid{grid-template-columns:1fr}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"清一色大对子",
+  "alternateName":"清一色大对子牌艺研究所",
+  "url":"https://www.example.com/qingyisedaduizi",
+  "description":"清一色大对子是川渝麻将中的高阶番型，解析清一色大对子的牌型结构、番数计算与实战打法。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"清一色大对子牌艺研究所",
+    "url":"https://www.example.com/"
+  },
+  "about":{
+    "@type":"Thing",
+    "name":"清一色大对子",
+    "description":"清一色大对子，即同一花色的四组刻子加一对将牌，是清一色与碰碰胡叠加的高番牌型。"
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="logo" href="#top" aria-label="清一色大对子 首页">
+      <span class="logo-mark" aria-hidden="true">清</span>
+      清一色大对子
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#what">牌型定义</a></li>
+        <li><a href="#patterns">经典牌型</a></li>
+        <li><a href="#howto">实战打法</a></li>
+        <li><a href="#myths">常见误区</a></li>
+        <li><a href="#stories">牌桌见闻</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div id="top"></div>
+
+  <!-- ============ HERO ============ -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="hero-inner">
+      <div>
+        <span class="hero-tag">川渝麻将 · 高番牌型系列</span>
+        <h1 id="heroTitle">清一色大对子：<em>一味在手</em>，四碰成局的高阶牌型</h1>
+        <p class="lead">
+          清一色大对子把「同花色」与「刻子」两层约束叠在一起：四组刻子加一对将牌，全部来自同一门花色。
+          它既是清一色大对子牌型的核心定义，也是无数牌手愿意为此拆牌、弃和、重组的理由。
+          本篇从番型结构、听牌路线、防守反算到常见误区，逐层拆解这一门手艺。
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#patterns">查看经典牌型</a>
+          <a class="btn btn-ghost" href="#howto">直接学打法</a>
+        </div>
+      </div>
+      <aside class="hero-panel" aria-label="牌型核心数据">
+        <h2>清一色大对子 结构速览</h2>
+        <div class="stat-grid">
+          <div class="stat"><b>4+1</b><span>四刻一将</span></div>
+          <div class="stat"><b>1 门</b><span>单一花色</span></div>
+          <div class="stat"><b>≥32 番</b><span>常见番型叠加区间</span></div>
+          <div class="stat"><b>≤13 张</b><span>成型前手牌上限</span></div>
+        </div>
+        <p class="hero-note">
+          说明：清一色大对子在各地规则中番数略有出入，本文以川渝主流玩法为基础展开，番值仅供打法推演参考。
+        </p>
+      </aside>
+    </div>
+  </section>
+
+  <!-- ============ WHAT ============ -->
+  <section id="what" aria-labelledby="whatTitle">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">Definition</span>
+        <h2 id="whatTitle">清一色大对子到底是什么 </h2>
+        <p>
+          它是一个「双重约束」牌型：花色约束决定你只能收集一门牌，结构约束决定你必须全部做刻子。
+          两条线同时满足，才是真正的清一色大对子；只满足其中一条，只是清一色或碰碰胡。
+        </p>
+      </div>
+
+      <div class="grid grid-3">
+        <article class="card reveal">
+          <div class="ico" aria-hidden="true">一</div>
+          <h3>花色单一</h3>
+          <p>整手牌只用万、条、筒中的一门，不混色、不借字牌。清一色大对子的第一步，往往是把其他两门全部打出，哪怕手上的对子看起来很有诱惑。</p>
+        </article>
+        <article class="card reveal">
+          <div class="ico" aria-hidden="true">二</div>
+          <h3>四刻成局</h3>
+          <p>四组牌全部为刻子（三张相同）或杠子，不允许顺子。这是「大对子」最硬的底线，也是它与普通清一色最大的分水岭。</p>
+        </article>
+        <article class="card reveal">
+          <div class="ico" aria-hidden="true">三</div>
+          <h3>一对将牌</h3>
+          <p>收尾的两张必须是同门同点数的对子。将牌往往决定听牌口数：留着中张对子，口数多；留着边张对子，成牌快但容易被读牌。</p>
+        </article>
+        <article class="card reveal">
+          <div class="ico" aria-hidden="true">四</div>
+          <h3>番型叠加</h3>
+          <p>清一色与碰碰胡本身都是大番，两者叠加后再计自摸、杠上开花、海底捞月等，清一色大对子往往能一次拉出足以翻盘的分数。</p>
+        </article>
+        <article class="card reveal">
+          <div class="ico" aria-hidden="true">五</div>
+          <h3>牌张稀缺</h3>
+          <p>单一花色只有 36 张牌，四组刻子加将牌需要 14 张，理论上限已掐死你的容错空间。清一色大对子的难点不在听，而在「能不能走到听」。</p>
+        </article>
+        <article class="card reveal">
+          <div class="ico" aria-hidden="true">六</div>
+          <h3>读牌明显</h3>
+          <p>一旦你连续打出两门牌，对手几乎立刻知道你在做清一色大对子。此时速度与隐蔽性只能二选一，这也是它最考验判断的地方。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PATTERNS ============ -->
+  <section id="patterns" aria-labelledby="patternsTitle">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">Patterns</span>
+        <h2 id="patternsTitle">六种经典清一色大对子牌型拆解</h2>
+        <p>
+          以下六组牌例覆盖了从入门到进阶的清一色大对子形态。点击标签可以筛选，输入关键词可以即时检索牌型要点。
+        </p>
+      </div>
+
+      <div class="toolbar" role="search" aria-label="牌型筛选">
+        <div class="search-box">
+          <span class="si" aria-hidden="true">🔍</span>
+          <input type="search" id="patternSearch" placeholder="输入关键词筛选，例如：将牌、边张、杠" aria-label="搜索牌型关键词">
+        </div>
+        <div class="chip-row" role="group" aria-label="牌型分类">
+          <button class="chip active" data-filter="all" type="button">全部</button>
+          <button class="chip" data-filter="万" type="button">万字牌型</button>
+          <button class="chip" data-filter="条" type="button">条子牌型</button>
+          <button class="chip" data-filter="筒" type="button">筒子牌型</button>
+        </div>
+        <p class="result-hint" id="resultHint" aria-live="polite">共 6 个牌型示例</p>
+      </div>
+
+      <div class="grid grid-3" id="patternGrid">
+        <article class="card article-card reveal" data-tags="万 中张 将牌">
+          <div class="article-meta"><span class="badge">万字</span><span>入门级</span></div>
+          <h3>中张密集成牌型</h3>
+          <p>三元、四元、五元三组中张刻子加一对六元作将。这类清一色大对子听牌口数最宽，因为中张被拆用的概率高，四条线同时有和牌机会。</p>
+          <div class="like-row">
+            <button class="like-btn" type="button" data-count="128">👍 128</button>
+            <button class="fav-btn" type="button">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card article-card reveal" data-tags="条 边张 速度牌型">
+          <div class="article-meta"><span class="badge">条子</span><span>速度优先</span></div>
+          <h3>边张对子速成型</h3>
+          <p>二条、三条刻子配合七条、八条、九条三连刻，以幺鸡作将。边张的清一色大对子成型快，路线单一，但一旦被对手读出，封堵也极为精准。</p>
+          <div class="like-row">
+            <button class="like-btn" type="button" data-count="96">👍 96</button>
+            <button class="fav-btn" type="button">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card article-card reveal" data-tags="筒 杠 高番">
+          <div class="article-meta"><span class="badge">筒子</span><span>高番路线</span></div>
+          <h3>带杠的清一色大对子</h3>
+          <p>三筒、六筒、九筒三组刻子，中间开出一组暗杠。杠子把这手清一色大对子的番数推高，也让补牌机会变多，但必须确保杠后仍能收回将牌。</p>
+          <div class="like-row">
+            <button class="like-btn" type="button" data-count="214">👍 214</button>
+            <button class="fav-btn" type="button">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card article-card reveal" data-tags="万 将牌 转型">
+          <div class="article-meta"><span class="badge">万字</span><span>转型案例</span></div>
+          <h3>碰中转型成对子</h3>
+          <p>本想做清一色顺子，中途连碰两巡后转向大对子。清一色大对子的转型窗口通常只有两到三巡，错过就只能退回普通清一色，番数直接腰斩。</p>
+          <div class="like-row">
+            <button class="like-btn" type="button" data-count="73">👍 73</button>
+            <button class="fav-btn" type="button">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card article-card reveal" data-tags="条 隐蔽 防守">
+          <div class="article-meta"><span class="badge">条子</span><span>隐蔽打法</span></div>
+          <h3>缓碰藏牌型</h3>
+          <p>故意不立刻碰牌，先打出一张无关牌迷惑对手，等清一色大对子结构基本完成再连续碰出。隐蔽性换取时间，代价是失去了部分进张机会。</p>
+          <div class="like-row">
+            <button class="like-btn" type="button" data-count="158">👍 158</button>
+            <button class="fav-btn" type="button">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card article-card reveal" data-tags="筒 万字 多口听">
+          <div class="article-meta"><span class="badge">筒子</span><span>多口听牌</span></div>
+          <h3>双对将多口听</h3>
+          <p>四组刻子已成，手中留两组对子作候选将牌，形成两门以上的清一色大对子听牌。这种形态的关键在于留住别人不容易打的中张对子，避免被白白卡死。</p>
+          <div class="like-row">
+            <button class="like-btn" type="button" data-count="187">👍 187</button>
+            <button class="fav-btn" type="button">☆ 收藏</button>
+          </div>
+        </article>
+      </div>
+
+      <div class="share-bar reveal">
+        <span>这份清一色大对子牌型手册不错？</span>
+        <button class="sbtn" id="copyLink" type="button">复制链接</button>
+        <button class="sbtn" id="shareTip" type="button">分享给牌友</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ HOWTO ============ -->
+  <section id="howto" aria-labelledby="howtoTitle">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">Method</span>
+        <h2 id="howtoTitle">清一色大对子怎么打：五步拆牌法</h2>
+        <p>
+          想把清一色大对子稳定做出来，靠的不是运气，而是固定的决策顺序。以下五步适合大多数开局手牌，建议按顺序执行。
+        </p>
+      </div>
+
+      <div class="steps">
+        <div class="step reveal">
+          <div class="step-num" aria-hidden="true">01</div>
+          <div>
+            <h3>开局定门，不要三心二意</h3>
+            <p>起手统计三门花色的对子与搭子数量，选对子数量最多、且孤张最少的一门定为目标门。清一色大对子的成败在第三巡就已定下七成，中途换门基本等于放弃。</p>
+          </div>
+        </div>
+        <div class="step reveal">
+          <div class="step-num" aria-hidden="true">02</div>
+          <div>
+            <h3>先弃孤张，再弃顺子搭子</h3>
+            <p>方块（连续三张）在清一色大对子里是负资产，越早拆越好。优先打出外门孤张，其次拆本门顺子搭子，把牌型结构向「对子 + 刻子」收紧。</p>
+          </div>
+        </div>
+        <div class="step reveal">
+          <div class="step-num" aria-hidden="true">03</div>
+          <div>
+            <h3>碰牌要看剩余张数</h3>
+            <p>一副刻子需要三张，牌池里已经出现两张大对子牌时，再碰就是死路。判断标准很简单：目标刻子的可见牌加手牌达到三张，才值得碰；否则改走将牌或其他对子。</p>
+          </div>
+        </div>
+        <div class="step reveal">
+          <div class="step-num" aria-hidden="true">04</div>
+          <div>
+            <h3>留中张对子做将，别急着定将</h3>
+            <p>清一色大对子的将牌应当留到最后确定。手里保留一到两组中张对子，听牌时选择对手最难弃的那一组作将，口数与隐蔽性都能兼顾。</p>
+          </div>
+        </div>
+        <div class="step reveal">
+          <div class="step-num" aria-hidden="true">05</div>
+          <div>
+            <h3>听牌后立即转守，反算对手</h3>
+            <p>四组刻子成型后，你最怕的是对手也在做同门清一色大对子。此时应根据牌池与对手舍牌节奏，判断关键张的剩余位置，宁可少和一口，也不要送出高番点炮。</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="split" style="margin-top:2.4rem">
+        <div class="media-frame reveal">
+          <img src="https://images.unsplash.com/photo-1511632765486-a01980e01a18?auto=format&fit=crop&w=900&q=70" alt="牌桌上铺开的麻将牌，呈现清一色大对子的刻子排列结构" loading="lazy" width="900" height="600">
+          <p class="figcap">清一色大对子的核心结构：同门四刻一将，排列整齐且无顺子干扰。</p>
+        </div>
+        <div class="reveal">
+          <h3>进退判断：什么时候该放弃清一色大对子</h3>
+          <p style="color:var(--ink-soft);font-size:.95rem">
+            牌局进入中盘后，如果目标门的对子仍不足三组、且已出现两组以上被对手碰走的刻子，说明清一色大对子的路线已经走不通。
+            这时最理智的选择是退回清一色顺子路线，或干脆转为防守。硬做清一色大对子最常见的结局，是把一手好牌打成孤张堆积。
+          </p>
+          <ul style="color:var(--ink-soft);font-size:.94rem;padding-left:1.15rem;margin-top:1rem">
+            <li>目标门仅剩 8 张以下未知牌，放弃结构改造。</li>
+            <li>对手连续两轮打出你需要的中间张，说明该张已被其队伍锁死。</li>
+            <li>已有一至两轮被碰走，必须重新核算剩余刻子数量。</li>
+            <li>自家分数落后时，止损保命优先于强行做清一色大对子。</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ MYTHS ============ -->
+  <section id="myths" aria-labelledby="mythsTitle">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">Myths</span>
+        <h2 id="mythsTitle">四个关于清一色大对子的常见误区</h2>
+        <p>很多牌友对清一色大对子的理解停留在「番数大就硬做」，忽略了结构约束带来的实际难度。</p>
+      </div>
+
+      <div class="grid grid-2">
+        <article class="card reveal">
+          <h3>误区一：番数大就值得冒险</h3>
+          <p>清一色大对子番数确实高，但它的期望值取决于成型概率。起手对子不足两组时，强行做清一色大对子的成功率极低，长期看并不划算。真正值得冒险的，是起手已有三组对子、且目标门孤张极少的牌。</p>
+        </article>
+        <article class="card reveal">
+          <h3>误区二：清一色大对子就是清一色加碰碰胡</h3>
+          <p>听上去没错，但实际计番中很多规则会对叠加番型设置上限或封顶。理解清一色大对子的价值，要放在整局分数结构中看，而不是单纯念一个番名。</p>
+        </article>
+        <article class="card reveal">
+          <h3>误区三：留将越早越好</h3>
+          <p>早定将等于提前丢掉变化空间。清一色大对子的听牌口数全靠将牌调整，越早锁定将牌，越容易被对手封住。把将牌留到听牌前一刻再决定，才是成熟打法。</p>
+        </article>
+        <article class="card reveal">
+          <h3>误区四：碰得越多越快</h3>
+          <p>碰牌减少手牌变化，也把清一色大对子的路线完全暴露。在牌局前期，适当缓碰能保留转型余地；只有在中后盘时间紧张时，快速碰出才是正确选择。</p>
+        </article>
+      </div>
+
+      <div class="quote-band reveal" style="margin-top:2.2rem">
+        <div>
+          <p>“清一色大对子从来不是一把赌运气的牌，而是一套严密的减法：减去杂色，减去顺子，减去犹豫，最后剩下的四刻一将，才是它真正的样子。”</p>
+          <cite>—— 清一色大对子牌艺研究所 · 牌型研究小组</cite>
+        </div>
+        <div class="pill">减法思维</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ STORIES ============ -->
+  <section id="stories" aria-labelledby="storiesTitle">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">Notes</span>
+        <h2 id="storiesTitle">牌桌见闻与清一色大对子实战点滴</h2>
+        <p>一些来自真实牌局节奏的观察，帮助你把抽象的清一色大对子技巧落回具体的对局场景。</p>
+      </div>
+
+      <div class="grid grid-3">
+        <article class="card reveal">
+          <div class="article-meta"><span class="badge">节奏</span><span>十二巡</span></div>
+          <h3>十二巡成型是常态</h3>
+          <p>统计多场对局后发现，清一色大对子多数在第十二巡前后成型。十巡内成型的，通常起手就有三组对子；超过十六巡才成型的，多半靠对手送张，属于不可复制的手气。</p>
+        </article>
+        <article class="card reveal">
+          <div class="article-meta"><span class="badge">防守</span><span>反算</span></div>
+          <h3>读对手的清一色大对子</h3>
+          <p>对手前五巡只打外门，第六巡起开始碰牌，且碰出的都是中间张，此时要立刻警惕。清一色大对子的特征很清晰：舍牌门类整齐、碰牌节奏集中、对子牌突然消失。</p>
+        </article>
+        <article class="card reveal">
+          <div class="article-meta"><span class="badge">心态</span><span>止损</span></div>
+          <h3>放弃也是一种技术</h3>
+          <p>不少牌手记得住做成清一色大对子的高光时刻，却忘了更多时候是放弃后才保住分数。能在合适时机主动放弃清一色大对子，比硬做出来更能体现牌技。</p>
+        </article>
+      </div>
+
+      <div class="split" style="margin-top:2.2rem">
+        <div class="reveal">
+          <h3>一个典型的牌局片段</h3>
+          <p style="color:var(--ink-soft);font-size:.95rem">
+            某局起手拿到条子两对、筒子一对加一张百搭，花牌稀少。前三巡打掉筒子与万字孤张，确立条子为目标门。
+            第七巡摸到第三组对子后，果断拆掉原本的一串顺子搭子，转向清一色大对子结构。
+            第十二巡完成四组刻子，听两张将牌口，最终在第十五巡自摸成牌。
+            整个过程没有一次多余碰牌，也没有在顺子路线上多做停留——这正是清一色大对子打法的典型节奏。
+          </p>
+        </div>
+        <div class="media-frame reveal">
+          <img src="https://images.unsplash.com/photo-1533692328991-08159ff19fca?auto=format&fit=crop&w=900&q=70" alt="两位牌友对坐牌桌，桌上牌面为单一花色刻子，体现清一色大对子牌局氛围" loading="lazy" width="900" height="600">
+          <p class="figcap">清一色大对子的牌局氛围：专注、安静，每一张舍牌都在传递信息。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FAQ ============ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faqTitle">清一色大对子常见问答</h2>
+        <p>点击问题即可展开，覆盖新手最常问到的六个核心疑问。</p>
+      </div>
+
+      <div class="faq-list" id="faqList">
+        <div class="faq-item reveal open">
+          <button class="faq-q" type="button" aria-expanded="true">
+            清一色大对子和普通清一色有什么区别？<span class="arrow" aria-hidden="true">▾</span>
+          </button>
+          <div class="faq-a">
+            两者都要使用同一门花色，但普通清一色允许顺子，结构更灵活；清一色大对子必须四组刻子加一对将，不能有顺子。因此清一色大对子番数更高，成型难度也更大。
+          </div>
+        </div>
+        <div class="faq-item reveal">
+          <button class="faq-q" type="button" aria-expanded="false">
+            做清一色大对子时，将牌应该选边张还是中张？<span class="arrow" aria-hidden="true">▾</span>
+          </button>
+          <div class="faq-a">
+            通常会优先保留中张对子作将牌，因为中张在牌局中更容易被弃出，听牌口数也更宽。边张对子成型快，但隐蔽性差、容易被对手卡死，适合时间紧张时使用。
+          </div>
+        </div>
+        <div class="faq-item reveal">
+          <button class="faq-q" type="button" aria-expanded="false">
+            中途碰到其他门牌，还能转清一色大对子吗？<span class="arrow" aria-hidden="true">▾</span>
+          </button>
+          <div class="faq-a">
+            理论上可以，但代价很大。已碰出的外门牌无法回收，会污染花色结构。除非该门对子极多且其他两门几乎无货，否则不建议中途转换，直接放弃结构改造更稳妥。
+          </div>
+        </div>
+        <div class="faq-item reveal">
+          <button class="faq-q" type="button" aria-expanded="false">
+            清一色大对子一定能比清一色小对子赢更多吗？<span class="arrow" aria-hidden="true">▾</span>
+          </button>
+          <div class="faq-a">
+            番数上通常更高，但期望收益还要看成型概率与被点炮风险。如果为了追求结构而错过大量进张机会，实际收益未必更高。判断标准是起手对子数量与目标门剩余牌张。
+          </div>
+        </div>
+        <div class="faq-item reveal">
+          <button class="faq-q" type="button" aria-expanded="false">
+            清一色大对子听牌后，要不要改牌？<span class="arrow" aria-hidden="true">▾</span>
+          </button>
+          <div class="faq-a">
+            一般不建议。四组刻子结构一旦完成，改牌意味着放弃已到手的番型。除非明显判断目标将牌已被对手锁死，否则抓紧剩余巡目等待和牌更合理。
+          </div>
+        </div>
+        <div class="faq-item reveal">
+          <button class="faq-q" type="button" aria-expanded="false">
+            如何在牌局中识别对手在做清一色大对子？<span class="arrow" aria-hidden="true">▾</span>
+          </button>
+          <div class="faq-a">
+            观察三点：舍牌是否长期集中在两门花色、是否频繁碰牌且碰出的都是中张、对子牌是否突然从牌池消失。三点同时出现，基本可以判定对手在做清一色大对子，需要立即调整防守策略。
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <div class="footer-logo">
+        <span class="logo-mark" aria-hidden="true">清</span>
+        清一色大对子
+      </div>
+      <p>
+        清一色大对子牌艺研究所专注于川渝麻将高番牌型研究，持续整理清一色大对子的结构、番型、打法与防守要点，帮助牌友建立稳定的清一色大对子决策体系。
+      </p>
+    </div>
+    <div>
+      <h4>牌型栏目</h4>
+      <ul>
+        <li><a href="#what">牌型定义</a></li>
+        <li><a href="#patterns">经典牌型</a></li>
+        <li><a href="#howto">实战打法</a></li>
+        <li><a href="#myths">常见误区</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>延伸阅读</h4>
+      <ul>
+        <li><a href="#stories">牌桌见闻</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#top">回到顶部</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>关于我们</h4>
+      <ul>
+        <li>牌型研究小组</li>
+        <li>川渝玩法整理</li>
+        <li>内容更新：2026-12-03</li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 清一色大对子牌艺研究所 · 内容仅供牌艺学习参考</span>
+    <span>本页主题：清一色大对子</span>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* ---------- 导航高亮 ---------- */
+  var navLinks = Array.prototype.slice.call(mainNav.querySelectorAll('a'));
+  var sections = navLinks.map(function(a){
+    return document.querySelector(a.getAttribute('href'));
+  }).filter(Boolean);
+  function setActive(){
+    var pos = window.scrollY + 130;
+    var current = null;
+    sections.forEach(function(sec){
+      if(sec.offsetTop <= pos) current = sec.id;
+    });
+    navLinks.forEach(function(a){
+      a.classList.toggle('active', current && a.getAttribute('href') === '#' + current);
+    });
+  }
+
+  /* ---------- Toast ---------- */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- 复制链接 / 分享 ---------- */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href.split('#')[0];
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('清一色大对子页面链接已复制');
+      }).catch(function(){
+        fallbackCopy(url);
+      });
+    } else {
+      fallbackCopy(url);
+    }
+  });
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try{ document.execCommand('copy'); showToast('清一色大对子页面链接已复制'); }
+    catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+    document.body.removeChild(ta);
+  }
+  document.getElementById('shareTip').addEventListener('click', function(){
+    showToast('分享提示：把本页链接发给牌友，一起研究清一色大对子');
+  });
+
+  /* ---------- 牌型筛选 + 搜索 ---------- */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#patternGrid .article-card'));
+  var searchInput = document.getElementById('patternSearch');
+  var resultHint = document.getElementById('resultHint');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tags = card.getAttribute('data-tags') || '';
+      var text = card.textContent.toLowerCase();
+      var matchFilter = (activeFilter === 'all') || tags.indexOf(activeFilter) !== -1;
+      var matchKw = !kw || text.indexOf(kw) !== -1 || tags.indexOf(kw) !== -1;
+      var show = matchFilter && matchKw;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+
+    var empty = document.getElementById('emptyState');
+    if(visible === 0){
+      if(!empty){
+        empty = document.createElement('div');
+        empty.id = 'emptyState';
+        empty.className = 'empty-state';
+        empty.textContent = '没有匹配的清一色大对子牌型，试试其他关键词，例如「将牌」「杠」「边张」。';
+        document.getElementById('patternGrid').appendChild(empty);
+      }
+    } else if(empty){
+      empty.parentNode.removeChild(empty);
+    }
+    resultHint.textContent = '共 ' + visible + ' 个牌型示例' + (kw ? '（关键词：' + searchInput.value.trim() + '）' : '');
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* ---------- 点赞 ---------- */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.getAttribute('data-count'), 10) || 0;
+      var liked = btn.classList.toggle('liked');
+      btn.textContent = '👍 ' + (liked ? base + 1 : base);
+      showToast(liked ? '已为这个清一色大对子牌型点赞' : '已取消点赞');
+    });
+  });
+
+  /* ---------- 收藏 ---------- */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var faved = btn.classList.toggle('faved');
+      btn.textContent = faved ? '★ 已收藏' : '☆ 收藏';
+      showToast(faved ? '已收藏这个清一色大对子牌型' : '已取消收藏');
+    });
+  });
+
+  /* ---------- FAQ 展开折叠 ---------- */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var isOpen = item.classList.contains('open');
+      item.classList.toggle('open', !isOpen);
+      q.setAttribute('aria-expanded', !isOpen ? 'true' : 'false');
+    });
+  });
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop = document.getElementById('toTop');
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* ---------- 滚动 / 显现动画 ---------- */
+  var revealEls = Array.prototype.slice.call(document.querySelectorAll('.reveal'));
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          en.target.classList.add('in');
+          io.unobserve(en.target);
+        }
+      });
+    }, {threshold:0.12, rootMargin:'0px 0px -40px 0px'});
+    revealEls.forEach(function(el){ io.observe(el); });
+  } else {
+    revealEls.forEach(function(el){ el.classList.add('in'); });
+  }
+
+  /* ---------- 滚动监听 ---------- */
+  var ticking = false;
+  window.addEventListener('scroll', function(){
+    if(!ticking){
+      window.requestAnimationFrame(function(){
+        setActive();
+        toTop.classList.toggle('show', window.scrollY > 520);
+        ticking = false;
+      });
+      ticking = true;
+    }
+  });
+  setActive();
+
+  /* ---------- 默认状态 ---------- */
+  applyFilter();
+})();
+</script>
+</body>
+</html>
